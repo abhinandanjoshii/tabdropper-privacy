@@ -1,85 +1,167 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
   <title>Privacy Policy - TabDropper</title>
+
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --accent: #4f46e5;
+      --text: #e5e7eb;
+      --text-dim: #9ca3af;
+      --border: #1f2933;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0f172a, #020617);
+      color: var(--text);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px;
+      background: var(--card);
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+      color: white;
+    }
+
+    h2 {
+      margin-top: 28px;
+      font-size: 18px;
+      color: var(--accent);
+    }
+
+    p {
+      color: var(--text-dim);
+      line-height: 1.6;
+    }
+
+    ul {
+      padding-left: 20px;
+      color: var(--text-dim);
+    }
+
+    li {
+      margin: 6px 0;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(79,70,229,0.15);
+      color: #a5b4fc;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      margin-top: 8px;
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 13px;
+      color: var(--text-dim);
+      border-top: 1px solid var(--border);
+      padding-top: 15px;
+    }
+
+    a {
+      color: #818cf8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
 </head>
 
-<body style="font-family: Arial; max-width: 800px; margin: auto; padding: 20px; line-height: 1.6;">
+<body>
 
-<h1>Privacy Policy for TabDropper</h1>
-<p><strong>Effective Date:</strong> 24th March 2026</p>
+  <div class="container">
 
-<p>TabDropper is a Chrome extension that allows users to share selected browser tabs using a short code. This policy explains what information is handled and how it is used.</p>
+    <h1>🔐 Privacy Policy</h1>
+    <div class="badge">TabDropper · Effective 24 March 2026</div>
 
-<h2>1. Information We Handle</h2>
-<p>When you use TabDropper, the extension processes only the data you explicitly choose to share:</p>
-<ul>
-  <li>Tab URLs</li>
-  <li>Tab titles (if available)</li>
-</ul>
-<p>No personal information, account data, or browsing history is collected automatically.</p>
+    <p>
+      TabDropper is a Chrome extension that allows users to share selected browser tabs
+      using a short code. This policy explains what information is handled and how it is used.
+    </p>
 
-<h2>2. When Data Is Collected</h2>
-<ul>
-  <li>Data is accessed only when you click the share/generate button</li>
-  <li>No background tracking or continuous monitoring occurs</li>
-</ul>
+    <h2>1. Information We Handle</h2>
+    <ul>
+      <li>Tab URLs</li>
+      <li>Tab titles (if available)</li>
+    </ul>
+    <p>No personal data or browsing history is collected automatically.</p>
 
-<h2>3. How the Data Is Used</h2>
-<p>The selected tab data is used solely to:</p>
-<ul>
-  <li>Generate a unique short code</li>
-  <li>Allow another user to retrieve those tabs using the code</li>
-</ul>
-<p>No other use is made of this data.</p>
+    <h2>2. When Data Is Collected</h2>
+    <ul>
+      <li>Only when you click "Generate Code"</li>
+      <li>No background tracking</li>
+    </ul>
 
-<h2>4. Data Storage and Retention</h2>
-<p>Data is temporarily stored using a secure cloud database powered by Upstash Redis.</p>
+    <h2>3. How Data Is Used</h2>
+    <ul>
+      <li>Generate a shareable code</li>
+      <li>Allow others to retrieve tabs</li>
+    </ul>
 
-<p><strong>a) One-time use codes</strong></p>
-<ul>
-  <li>Can be accessed only once</li>
-  <li>After first access, the data is marked as used</li>
-  <li>Data is automatically deleted within 1 hour</li>
-</ul>
+    <h2>4. Storage & Retention</h2>
+    <p>Data is stored securely using Upstash Redis.</p>
 
-<p><strong>b) Multi-use codes</strong></p>
-<ul>
-  <li>Can be accessed multiple times</li>
-  <li>Data is automatically deleted within 24 hours</li>
-</ul>
+    <p><strong>One-time codes:</strong></p>
+    <ul>
+      <li>Accessible once</li>
+      <li>Deleted within 1 hour</li>
+    </ul>
 
-<p>No data is stored permanently.</p>
+    <p><strong>Multi-use codes:</strong></p>
+    <ul>
+      <li>Reusable</li>
+      <li>Deleted within 24 hours</li>
+    </ul>
 
-<h2>5. Data Sharing</h2>
-<p>Data is not sold, rented, or shared with third parties.</p>
-<p>Data is only accessible to anyone who has the generated short code.</p>
+    <h2>5. Data Sharing</h2>
+    <p>No data is sold or shared. Only users with the code can access it.</p>
 
-<h2>6. User Control</h2>
-<ul>
-  <li>You choose which tabs to share</li>
-  <li>You choose whether the code is one-time or reusable</li>
-  <li>No data is collected without your explicit action</li>
-</ul>
+    <h2>6. User Control</h2>
+    <ul>
+      <li>You select tabs manually</li>
+      <li>You control sharing type</li>
+    </ul>
 
-<h2>7. Security</h2>
-<p>Reasonable measures are used to protect data during its short storage period.</p>
-<p>However, users should avoid sharing sensitive or personal tabs.</p>
+    <h2>7. Security</h2>
+    <p>We use reasonable safeguards, but avoid sharing sensitive tabs.</p>
 
-<h2>8. No Tracking or Advertising</h2>
-<p>TabDropper does not:</p>
-<ul>
-  <li>Track user activity</li>
-  <li>Use cookies for tracking</li>
-  <li>Serve ads or analytics</li>
-</ul>
+    <h2>8. No Tracking</h2>
+    <ul>
+      <li>No tracking</li>
+      <li>No cookies</li>
+      <li>No ads</li>
+    </ul>
 
-<h2>9. Changes to This Policy</h2>
-<p>This policy may be updated from time to time. Updates will be posted on this page.</p>
+    <h2>9. Updates</h2>
+    <p>This policy may change. Updates will appear here.</p>
 
-<h2>10. Contact</h2>
-<p>For questions or support, contact:</p>
-<p><strong>work@abhinandanjoshi.xyz</strong></p>
+    <h2>10. Contact</h2>
+    <p>Email: <a href="mailto:work@abhinandanjoshi.xyz">work@abhinandanjoshi.xyz</a></p>
+
+    <div class="footer">
+      Built with simplicity. No tracking. No nonsense.
+    </div>
+
+  </div>
 
 </body>
 </html>
